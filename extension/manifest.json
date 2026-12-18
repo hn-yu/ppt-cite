@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "PPT Cite",
+  "version": "1.2.1",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "\u590d\u5236 PPT \u5f15\u7528"
+  },
+  "host_permissions": [
+    "https://arxiv.org/*"
+  ],
+  "description": "One-click slide citations for papers, code, preprints and websites."
+}
